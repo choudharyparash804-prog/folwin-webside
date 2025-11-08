@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Folwin — Mobile Displays & Combo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar" role="banner">
+        <img class="logo" src="folwin_logo2.jpg" alt="">
+        <div class="location_info">
+            <div>
+                <img src="location.svg" alt="">
+            </div>
+            <div class="lines">
+                <a href=""> <span class="line1">Karol Bagh New delhi 110056</span></a>
+                <span class="line2">Update Location</span>
+            </div>
+        </div>
+        <div class="searchbar" role="search" aria-label="Search products">
+            <svg class="invert" width="35" height="35" viewBox="0 0 24 24" fill="none" aria-hidden>
+                <path d="M21 21l-4.35-4.35" stroke="white" stroke-width="1.9" stroke-linecap="round" />
+                <circle cx="11" cy="11" r="6.25" stroke="white" stroke-width="1.5" />
+            </svg>
+            <input id="globalSearch" type="search" placeholder="Search for products, brand or model"
+                aria-label="Search products">
+            <button id="searchBtn" class="btn" type="button">Search</button>
+        </div>
+        <div class="top-actions" role="navigation" aria-label="Top actions">
+            <button class="btn" id="loginBtn" type="button">Login</button>
+            <button class="btn" id="content" type="button">Contect</button>
+            <div class="cart" aria-hidden>
+                <svg class="invert" width="25" height="25" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 6h15l-1.5 9h-12z" stroke="white" stroke-width="1.4" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <circle cx="10" cy="19.5" r="1.5" fill="white" />
+                    <circle cx="18" cy="19.5" r="1.5" fill="white" />
+                </svg>
+                <span>Cart</span>
+                <span id="cartCount" class="count">0</span>
+            </div>
+        </div>
+        <!-- Filter Toggle Button for Mobile -->
+        <button class="filter-toggle" aria-label="Toggle filters" aria-expanded="false">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="6" x2="20" y2="6"></line>
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+        </button>
+    </header>
+    <div class="second_header">
+        <span>Premium Quality For Buyer</span>
+        <span class="combo_mobile"> "LCD-FOLDER-COMBO"</span>
+    </div>
+    <div class="page" role="main">
+        <aside class="breadcrumbs" aria-label="Breadcrumbs">Home › Mobile Combo › Mobile Displays</aside>
+        <div class="heading">
+            <div>
+                <div class="title">Mobile Displays & Combo</div>
+                <div class="subtitle" id="productStats">Showing 12 products</div>
+            </div>
+            <div class="controls" style="max-width:520px;">
+                <div class="sort">
+                    <label for="sortSelect" style="font-size:13px;color:black;margin-right:8px">Sort
+                        by</label>
+                    <select id="sortSelect" aria-label="Sort products">
+                        <option value="popularity">Popularity</option>
+                        <option value="price-asc">Price — Low to High</option>
+                        <option value="price-desc">Price — High to Low</option>
+                        <option value="newest">Newest First</option>
+                    </select>
+                </div>
+                <div class="stats" id="resultsText">12 results</div>
+            </div>
+        </div>
+    </div><br>
+    <main style="margin-bottom: 25px;">
+        <div class="main">
+            <!-- Filters Sidebar -->
+            <div class="filter-sidebar">
+                <aside class="filters" aria-label="Filters">
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+                        <h3 style="margin:0">Filters</h3>
+                        <button id="clearFilters" class="clear-filters" type="button">Clear</button>
+                    </div>
+                    <div class="filter-group" data-filter="category">
+                        <h4>Category</h4>
+                        <div class="checkbox">
+                            <input type="checkbox" id="cat-mobile-displays" checked>
+                            <label for="cat-mobile-displays">Mobile Displays</label>
+                        </div>
+                    </div>
+                    <div class="filter-group" data-filter="brand">
+                        <h4>Brand</h4>
+                        <div class="brand-search">
+                            <input id="brandSearch" placeholder="Search brand" type="search" aria-label="Search brand">
+                        </div>
+                        <div class="checkbox-list" id="brandList" aria-hidden>
+                            <label class="checkbox"><input type="checkbox" data-brand="Apple" checked> Apple</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Samsung" checked> Samsung</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Xiaomi" checked> Xiaomi</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Vivo" checked> Vivo</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Oppo" checked> Oppo</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Realme" checked> Realme</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="OnePlus" checked> OnePlus</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="iQOO" checked> iQOO</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Infinix" checked> Infinix</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Tecno" checked> Tecno</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Lava" checked> Lava</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Micromax" checked> Micromax</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Motorola" checked> Motorola</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Poco" checked> Poco</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Redmi" checked> Redmi</label>
+                            <label class="checkbox"><input type="checkbox" data-brand="Nokia" checked> Nokia</label>
+                        </div>
+                    </div>
+                    <div class="filter-group" data-filter="display-type">
+                        <h4>Display Type</h4>
+                        <div class="checkbox-list" id="displayTypeList">
+                            <label class="checkbox"><input type="checkbox" data-type="LCD" checked> LCD</label>
+                            <label class="checkbox"><input type="checkbox" data-type="Touchscreen" checked> Touchscreen</label>
+                            <label class="checkbox"><input type="checkbox" data-type="AMOLED" checked> AMOLED</label>
+                            <label class="checkbox"><input type="checkbox" data-type="IPS" checked> IPS</label>
+                            <label class="checkbox"><input type="checkbox" data-type="OLED" checked> OLED</label>
+                        </div>
+                    </div>
+                    <div>
+                        <style>
+                            ul li a {
+                                color: var(--black);
+                                text-decoration: none;
+                                display: inline-block;
+                                margin-bottom: 5px;
+                            }
+                            ul li a:hover {
+                                background-color: #f0f0f0;
+                                color: black;
+                                text-decoration: underline;
+                            }
+                        </style>
+                        <ul style="list-style: none; padding: 0; margin: 0;">
+                            <li style="font-weight: bold; margin-bottom: 20px;">Price</li>
+                            <li><a href="#" data-price="under-1000">Under ₹500</a></li>
+                            <li><a href="#" data-price="1000-5000">₹5000 - ₹1,000</a></li>
+                            <li><a href="#" data-price="5000-10000">₹1,000 - ₹15,00</a></li>
+                            <li><a href="#" data-price="10000-20000">₹15,00 - ₹2,000</a></li>
+                            <li><a href="#" data-price="10000-20000">₹2,000 - ₹5,000</a></li>
+                            <li><a href="#" data-price="over-20000">Over ₹10,000</a></li>
+                        </ul>
+                    </div>
+                    <style>
+                        /* ----- Price Filter Section ----- */
+                        .filter-group[data-filter="price"] {
+                            border-top: 1px solid #ddd;
+                            padding-top: 12px;
+                            margin-top: 12px;
+                        }
+                        .filter-group[data-filter="price"] h4 {
+                            font-size: 15px;
+                            font-weight: 600;
+                            color: #222;
+                            margin-bottom: 10px;
+                        }
+                        .filter-group[data-filter="price"] input[type="number"] {
+                            width: 100%;
+                            padding: 6px 8px;
+                            border: 1px solid #ccc;
+                            border-radius: 6px;
+                            outline: none;
+                            font-size: 13px;
+                            box-sizing: border-box;
+                            transition: all 0.2s ease-in-out;
+                        }
+                        .filter-group[data-filter="price"] input[type="number"]:focus {
+                            border-color: #007bff;
+                            box-shadow: 0 0 3px rgba(0, 123, 255, 0.3);
+                        }
+                        .filter-group[data-filter="price"]>div:first-of-type {
+                            display: flex;
+                            gap: 8px;
+                        }
+                        .filter-group[data-filter="price"] .btn {
+                            background-color: #007bff;
+                            color: white;
+                            border: none;
+                            border-radius: 6px;
+                            padding: 6px 0;
+                            width: 100%;
+                            font-size: 14px;
+                            cursor: pointer;
+                            transition: background-color 0.2s ease-in-out;
+                            margin-top: 8px;
+                        }
+                        .filter-group[data-filter="price"] .btn:hover {
+                            background-color: #0056b3;
+                        }
+                    </style>
+                    <div class="filter-group" data-filter="price">
+                        <h4>Price</h4>
+                        <div class="price-inputs">
+                            <input id="minPrice" type="number" placeholder="Min" min="0" />
+                            <input id="maxPrice" type="number" placeholder="Max" min="0" />
+                        </div>
+                        <button id="applyPrice" class="btn" type="button">Apply</button>
+                    </div>
+                </aside>
+            </div>
+            <!-- Product Grid -->
+            <section class="content" style="flex:1">
+                <div id="gridWrap">
+                    <div id="productGrid" class="product-grid" aria-live="polite">
+                        <!-- Static Cards Start -->
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <!-- Repeat the above article 14 more times for 15 total cards -->
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="https://cdn.beebom.com/mobile/apple-iphone-17-pro-max-front-back-1.png"
+                                    alt="">
+                            </div>
+                            <div>
+                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <button class="add" data-id="1">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <!-- Right Box (info cards) -->
+            <aside style="margin-right: 5px;">
+                <div class="right-box">
+                    <div class="right-box-content">
+                        <h3>Why Choose Folwin?</h3>
+                        <ul>
+                            <li>High-Quality Products</li>
+                            <li>Competitive Prices</li>
+                            <li>Excellent Customer Service</li>
+                            <li>Fast Shipping</li>
+                            <li>HD-Plus Quality</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="right-card">
+                    <img src="https://www.imagineonline.store/cdn/shop/files/iPhone_16_Plus_Ultramarine_PDP_Image_Position_1__en-IN_56ad0f25-dbfe-46d6-9032-acb6a7dd54e6.jpg?v=1759210078"
+                        alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem quod, totam ut vitae
+                        necessitatibus expedita.</p>
+                </div>
+                <!-- about Quality box -->
+                <div>
+                    <section class="right-promo" role="region" aria-labelledby="promoTitle">
+                        <h3 id="promoTitle">Shop with confidence — Folwin Combo Benefits</h3>
+                        <p> Premium-grade displays, trusted repairs and worry-free returns. Everything tuned for speed,
+                            clarity and long-term value — designed to delight when you open the box. </p>
+                        <ul class="benefits">
+                            <li> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
+                                    <path d="M20 6L9 17l-5-5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                <div> <strong>Genuine HD-Plus Displays</strong> <span>Factory-grade replacement screens
+                                        for crisp colours and accurate touch.</span> </div>
+                            </li>
+                            <li> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
+                                    <path d="M20 6L9 17l-5-5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                <div> <strong>6-Months Warranty</strong> <span>Parts &amp; workmanship covered — no
+                                        hidden terms.</span> </div>
+                            </li>
+                            <li> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
+                                    <path d="M20 6L9 17l-5-5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                <div> <strong>Fast, Insured Shipping</strong> <span>Tracked delivery and secure
+                                        packaging — usually ships same day.</span> </div>
+                            </li>
+                            <li> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
+                                    <path d="M20 6L9 17l-5-5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                <div> <strong>30‑Day Easy Returns</strong> <span>Hassle-free returns if the part doesn't
+                                        meet expectations.</span> </div>
+                            </li>
+                            <li> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
+                                    <path d="M20 6L9 17l-5-5" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                <div> <strong>Expert Support 24/7</strong> <span>Live chat and technician guidance to
+                                        help you choose the right part.</span> </div>
+                            </li>
+                        </ul>
+                        <div class="promo-meta" aria-hidden>
+                            <div class="rating"> <svg viewBox="0 0 86 14" fill="none" aria-hidden>
+                                    <defs>
+                                        <linearGradient id="g" x1="0" x2="1">
+                                            <stop offset="0" stop-color="#f59e0b" />
+                                            <stop offset="1" stop-color="#f97316" />
+                                        </linearGradient>
+                                    </defs>
+                                    <g fill="url(#g)">
+                                        <path d="M6 0l1.9 4.5L12 6l-3 2.5L9.9 14 6 11.2 2.1 14 3 8.5 0 6l4.1-1.5L6 0z">
+                                        </path>
+                                    </g>
+                                </svg> <span class="score">4.7</span> <span
+                                    style="font-size:12px;color:#666;margin-left:6px">• 5.4k reviews</span> </div> <span
+                                class="trusted-badge">Trusted seller</span>
+                        </div>
+                        <div class="actions"> <button type="button" class="btn primary">Shop Combo Now</button> <button
+                                type="button" class="btn ghost">Learn more</button> </div>
+                        <details>
+                            <summary>How it works</summary>
+                            <p style="margin:8px 0 0;line-height:1.4"> Choose your device → pick the correct combo →
+                                checkout. We verify compatibility and lifetime care
+                                guidance with every order. </p>
+                        </details>
+                    </section>
+                </div>
+                <div class="right-card">
+                    <img src="https://www.imagineonline.store/cdn/shop/files/iPhone_16_Plus_Ultramarine_PDP_Image_Position_1__en-IN_56ad0f25-dbfe-46d6-9032-acb6a7dd54e6.jpg?v=1759210078"
+                        alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem quod, totam ut vitae
+                        necessitatibus expedita.</p>
+                </div>
+                <div class="right-card">
+                    <img src="https://www.imagineonline.store/cdn/shop/files/iPhone_16_Plus_Ultramarine_PDP_Image_Position_1__en-IN_56ad0f25-dbfe-46d6-9032-acb6a7dd54e6.jpg?v=1759210078"
+                        alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem quod, totam ut vitae
+                        necessitatibus expedita.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <!-- second -->
+    <main>
+        <div class="text" <h3>Most Popular Models</h3>
+        </div>
+        <div class="product-grid2">
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+            <div class="second_card">
+                <div class="thumb_div">
+                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
+                        alt="">
+                </div>
+                <div class="second_card_content">
+                    <h3>Samsung S23 Ultra</h3>
+                    <div class="seller">Sold by <strong>Folwin</strong></div>
+                    <div class="rating">
+                        <div class="score">3.8</div>
+                        <div>330 reviews</div>
+                    </div>
+                    <div class="price-row">
+                        <div class="price">₹1,259</div>
+                        <div class="mrp">₹2,599</div>
+                        <div class="discount">52% off</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <hr>
+    <div class="details">
+        <div>
+            <h2>See More Information</h2>
+        </div>
+        <div class="button_div">
+            <button>click here</button>
+        </div>
+    </div>
+    <hr style="margin-bottom: 3rem;">
+    <!--=====Footer Section=====-->
+    <footer class="footer">
+        <div class="footer-container">
+            <h2>FOLWIN</h2>
+            <p class="tagline">
+                Welcome to <strong>Folwin</strong> — your trusted destination for quality products and great
+                service.
+                Visit us for the best deals and a wide variety of items.
+            </p>
+            <div class="footer-info">
+                <p><strong> Address:</strong> 5/57, Ground Floor, Shop No:-17, Karol Bagh, New Delhi-110005 </p>
+                <p><strong> Opening Hours:</strong> Tuesday – Sunday: 9:00 AM – 9:00 PM | <br>Monday: Closed </p>
+                <p><strong> Contact:</strong> +91 1234567890</p>
+                <p><strong>WhatsApp:</strong> +91 1234567890</p>
+                <p><strong>Email:</strong> folwin97@gmail.com</p>
+            </div>
+            <div class="footer-social">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+            </div>
+            <hr>
+        </div>
+    </footer>
+    <hr>
+    <footer class="last_footer">
+        <p class="copyright">© 2025 Folwin. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
