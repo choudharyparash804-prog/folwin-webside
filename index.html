@@ -62,21 +62,9 @@
         <div class="heading">
             <div>
                 <div class="title">Mobile Displays & Combo</div>
-                <div class="subtitle" id="productStats">Showing 12 products</div>
+                <!-- <div class="subtitle" id="productStats">Showing 28 products</div> -->
             </div>
-            <div class="controls" style="max-width:520px;">
-                <div class="sort">
-                    <label for="sortSelect" style="font-size:13px;color:black;margin-right:8px">Sort
-                        by</label>
-                    <select id="sortSelect" aria-label="Sort products">
-                        <option value="popularity">Popularity</option>
-                        <option value="price-asc">Price — Low to High</option>
-                        <option value="price-desc">Price — High to Low</option>
-                        <option value="newest">Newest First</option>
-                    </select>
-                </div>
-                <div class="stats" id="resultsText">12 results</div>
-            </div>
+           
         </div>
     </div><br>
     <main style="margin-bottom: 25px;">
@@ -150,11 +138,10 @@
                         <ul style="list-style: none; padding: 0; margin: 0;">
                             <li style="font-weight: bold; margin-bottom: 20px;">Price</li>
                             <li><a href="#" data-price="under-1000">Under ₹500</a></li>
-                            <li><a href="#" data-price="1000-5000">₹5000 - ₹1,000</a></li>
-                            <li><a href="#" data-price="5000-10000">₹1,000 - ₹15,00</a></li>
-                            <li><a href="#" data-price="10000-20000">₹15,00 - ₹2,000</a></li>
-                            <li><a href="#" data-price="10000-20000">₹2,000 - ₹5,000</a></li>
-                            <li><a href="#" data-price="over-20000">Over ₹10,000</a></li>
+                            <li><a href="#" data-price="1000-5000">₹1,000 - ₹5,000</a></li>
+                            <li><a href="#" data-price="5000-10000">₹5,000 - ₹10,000</a></li>
+                            <li><a href="#" data-price="10000-20000">₹10,000 - ₹20,000</a></li>
+                            <li><a href="#" data-price="over-20000">Over ₹20,000</a></li>
                         </ul>
                     </div>
                     <style>
@@ -225,12 +212,12 @@
                 <div id="gridWrap">
                     <div id="productGrid" class="product-grid" aria-live="polite">
                         <!-- Static Cards Start -->
-                        <article class="card">
+                        <article class="card" data-brand="oppo,realme">
                             <div class="thumb">
-                                <img class="thumb-img" src="apple.png" alt="">
+                                <img class="thumb-img" src="display1.jpeg"  style="transform: scale(1.6);" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>OPPO-A7,A5S REALME-3,3I</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -242,18 +229,15 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                           
                         </article>
                         <!-- Repeat the above article 14 more times for 15 total cards -->
-                        <article class="card">
+                        <article class="card" data-brand="vivo">
                             <div class="thumb">
-                                <img class="thumb-img" src="apple.png" alt="">
+                                <img class="thumb-img"  src="display2.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>VIVO-Y36 4G</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -265,17 +249,14 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                          
                         </article>
                         <article class="card">
                             <div class="thumb">
-                                <img class="thumb-img" src="apple.png" alt="">
+                                <img class="thumb-img" src="display3.jpeg" style="transform: scale(1.6);" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>MI NOTE-10PRO</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -287,18 +268,15 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                          
                         </article>
                         <article class="card">
                             <div class="thumb">
 
-                                <img class="thumb-img" src="apple.png" alt="">
+                                <img class="thumb-img" src="display4.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>MI NOTE-11PRO</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -310,105 +288,14 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
-                        </article>
-                        <article class="card">
-                            <div class="thumb">
-                                <img src="display1.jpeg" alt="">
-                            </div>
-                            <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
-                                <div class="seller">Sold by <strong>Folwin</strong></div>
-                                <div class="rating">
-                                    <div class="score">3.8</div>
-                                    <div>45 reviews</div>
-                                </div>
-                                <div class="price-row">
-                                    <div class="price">₹1,259</div>
-                                    <div class="mrp">₹2,599</div>
-                                    <div class="discount">52% off</div>
-                                </div>
-                            </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
-                        </article>
-                        <article class="card">
-                            <div class="thumb">
-                                <img src="display2.jpeg" alt="">
-                            </div>
-                            <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
-                                <div class="seller">Sold by <strong>Folwin</strong></div>
-                                <div class="rating">
-                                    <div class="score">3.8</div>
-                                    <div>45 reviews</div>
-                                </div>
-                                <div class="price-row">
-                                    <div class="price">₹1,259</div>
-                                    <div class="mrp">₹2,599</div>
-                                    <div class="discount">52% off</div>
-                                </div>
-                            </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
-                        </article>
-                        <article class="card">
-                            <div class="thumb">
-                                <img src="display3.jpeg" alt="">
-                            </div>
-                            <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
-                                <div class="seller">Sold by <strong>Folwin</strong></div>
-                                <div class="rating">
-                                    <div class="score">3.8</div>
-                                    <div>45 reviews</div>
-                                </div>
-                                <div class="price-row">
-                                    <div class="price">₹1,259</div>
-                                    <div class="mrp">₹2,599</div>
-                                    <div class="discount">52% off</div>
-                                </div>
-                            </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
-                        </article>
-                        <article class="card">
-                            <div class="thumb">
-                                <img src="display4.jpeg" alt="">
-                            </div>
-                            <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
-                                <div class="seller">Sold by <strong>Folwin</strong></div>
-                                <div class="rating">
-                                    <div class="score">3.8</div>
-                                    <div>45 reviews</div>
-                                </div>
-                                <div class="price-row">
-                                    <div class="price">₹1,259</div>
-                                    <div class="mrp">₹2,599</div>
-                                    <div class="discount">52% off</div>
-                                </div>
-                            </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                            
                         </article>
                         <article class="card">
                             <div class="thumb">
                                 <img src="display5.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>VIVO-Y100 4G </h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -420,17 +307,14 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                           
                         </article>
                         <article class="card">
                             <div class="thumb">
                                 <img src="display6.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>VIVO-Y20,Y22,Y21 NEW</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -442,17 +326,14 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                           
                         </article>
                         <article class="card">
                             <div class="thumb">
                                 <img src="display7.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>VIVO-Y29 4G, Y38 5G</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -464,17 +345,17 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                             <!-- <div class="card-actions">
+                                <button class="add" data-id="7">Add to cart</button>
+                                <button class="fav" aria-pressed="false" data-id="7">♡</button>
+                            </div>  -->
                         </article>
                         <article class="card">
                             <div class="thumb">
-                                <img src="display8.jpeg" alt="">
+                                <img src="display8.jpeg"  style="transform: scale(1.6);" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>OPPO- F17 PRO</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -486,17 +367,14 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                         
                         </article>
                         <article class="card">
                             <div class="thumb">
                                 <img src="display9.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>VIVO-V20</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -508,17 +386,14 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
-                            </div>
+                            
                         </article>
                         <article class="card">
                             <div class="thumb">
                                 <img src="display10.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>SAMSUNG-A20</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -530,17 +405,89 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                            
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="display11.jpeg" alt="">
+                            </div>
+                            <div>
+                                <h3>READMI-A5 NEW/POCO-C71</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                          
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="display12.jpeg" alt="">
+                            </div>
+                            <div>
+                                <h3>READMI-10 PRIME</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                            
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="display13.jpeg" alt="">
+                            </div>
+                            <div>
+                                <h3>MI NOTE-10 5G</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
+                            </div>
+                           
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="display14.jpeg" alt="">
+                            </div>
+                            <div>
+                                <h3>MI NOTE-9</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
                             </div>
                         </article>
                         <article class="card">
                             <div class="thumb">
-                                <img src="display1.jpeg" alt="">
+                                <img src="display15.jpeg" alt="">
                             </div>
                             <div>
-                                <h3>Folwin LCD Mobile Display for Infinix S5 Pro</h3>
+                                <h3>VIVO-Y12,Y15,Y17</h3>
                                 <div class="seller">Sold by <strong>Folwin</strong></div>
                                 <div class="rating">
                                     <div class="score">3.8</div>
@@ -552,9 +499,23 @@
                                     <div class="discount">52% off</div>
                                 </div>
                             </div>
-                            <div class="card-actions">
-                                <button class="add" data-id="1">Add to cart</button>
-                                <button class="fav" aria-pressed="false" data-id="1">♡</button>
+                        </article>
+                        <article class="card">
+                            <div class="thumb">
+                                <img src="display16.jpeg" alt="">
+                            </div>
+                            <div>
+                                <h3>VIVO-T1 5G</h3>
+                                <div class="seller">Sold by <strong>Folwin</strong></div>
+                                <div class="rating">
+                                    <div class="score">3.8</div>
+                                    <div>45 reviews</div>
+                                </div>
+                                <div class="price-row">
+                                    <div class="price">₹1,259</div>
+                                    <div class="mrp">₹2,599</div>
+                                    <div class="discount">52% off</div>
+                                </div>
                             </div>
                         </article>
                     </div>
@@ -576,7 +537,7 @@
                 </div>
                 <div class="right-card">
 
-                    <img class="right-card-first-img" src="display6.jpeg" alt="">
+                    <img class="right-card-first-img" src="display19.jpeg" alt="">
 
                     <span
                         style="font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.05rem; color: #222; font-weight: 500; line-height: 1.5; display: block; margin: 10px 0 0;">
@@ -652,13 +613,14 @@
                         </details>
                     </section>
                 </div>
-                <div class="right-card">
-                    <img src="display7.jpeg" alt="">
-                        <span
-                            style="font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.05rem; color: #222; font-weight: 500; line-height: 1.5; display: block; margin: 10px 0 0;">
-                            Discover the difference with Folwin — top-quality mobile displays for a brighter, smoother experience every time.
-                        </span>
-                </div>
+                <!-- <div class="right-card">
+                    <img src="display17.jpeg" alt="">
+                    <span
+                        style="font-family: 'Segoe UI', Arial, sans-serif; font-size: 1.05rem; color: #222; font-weight: 500; line-height: 1.5; display: block; margin: 10px 0 0;">
+                        Discover the difference with Folwin — top-quality mobile displays for a brighter, smoother
+                        experience every time.
+                    </span>
+                </div> -->
 
             </aside>
         </div>
@@ -670,11 +632,11 @@
         <div class="product-grid2">
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    
+                    <img src="display17.jpeg" style="transform: scale(1); top:10px;"  alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>VIVO-Y91,Y93,Y95</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -689,11 +651,11 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                   
+                    <img src="display18.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>VIVO-Y19 5G</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -708,11 +670,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display19.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>OPPO-F19,F-19 PRO</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -727,11 +688,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display20.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>VIVO-F21 PRO-4G</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -746,11 +706,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display21.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>REALME-X</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -765,11 +724,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display22.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>VIVO-Y02</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -784,11 +742,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display1.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>OPPO-A12</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -803,11 +760,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display2.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>VIVO-Y27 4G</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -822,11 +778,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display9.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>VIVO-V20E 4G</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -841,11 +796,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display10.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>Samsung A20</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -860,11 +814,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display11.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>POCO C71</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -879,11 +832,10 @@
             </div>
             <div class="second_card">
                 <div class="thumb_div">
-                    <img src="https://5.imimg.com/data5/SELLER/Default/2025/1/480161771/PJ/BG/XJ/43743224/samsung-galaxy-s23-5g-smartphone-250x250.jpg"
-                        alt="">
+                    <img src="display13.jpeg" alt="">
                 </div>
                 <div class="second_card_content">
-                    <h3>Samsung S23 Ultra</h3>
+                    <h3>POCO-M3 PRO</h3>
                     <div class="seller">Sold by <strong>Folwin</strong></div>
                     <div class="rating">
                         <div class="score">3.8</div>
@@ -919,13 +871,13 @@
             </p>
             <div class="footer-info">
                 <p><strong> Address:</strong> 5/57, Ground Floor, Shop No:-17, Karol Bagh, New Delhi-110005 </p>
-                <p><strong> Opening Hours:</strong> Tuesday – Sunday: 9:00 AM – 9:00 PM | <br>Monday: Closed </p>
-                <p><strong> Contact:</strong> +91 1234567890</p>
-                <p><strong>WhatsApp:</strong> +91 1234567890</p>
-                <p><strong>Email:</strong> folwin97@gmail.com</p>
+                <p><strong> Opening Hours:</strong> Tuesday – Sunday: 9:00 AM – 9:00 PM | <br><span style="color:rgba(255, 95, 124, 0.85); font-size: 30px ;">Monday: Closed</span></p>
+                <p><strong> Contact:</strong> +918882342117</p>
+                <p><strong>WhatsApp:</strong> +918882342117</p>
+                <!-- <p><strong>Email:</strong> folwin97@gmail.com</p> -->
             </div>
             <div class="footer-social">
-                <a href="#">Facebook</a>
+                <!-- <a href="#">Facebook</a> -->
                 <a href="#">Instagram</a>
                 <a href="#">WhatsApp</a>
             </div>

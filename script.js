@@ -262,16 +262,16 @@ document.addEventListener('DOMContentLoaded', () => {
             let url = '';
 
             switch (platform) {
-                case 'facebook':
-                    url = 'https://facebook.com/folwin'; // Change this to your actual Facebook page
-                    break;
+                // case 'facebook':
+                //     url = 'https://facebook.com/folwin'; // Change this to your actual Facebook page
+                //     break;
                 case 'instagram':
                     url = 'https://www.instagram.com/folwin_indiadelhi?igsh=ODdiNHpmNGN0ZHl6';
                     break;
                 case 'whatsapp':
-                    const phoneNumber = '+911234567890'; // Change this to your actual WhatsApp number
+                    const phoneNumber = '+918882342117'; // Change this to your actual WhatsApp number
                     const message = encodeURIComponent('Hello Folwin, I have a query about your products!');
-                    url = `https://wa.me/${phoneNumber}?text=${message}`;
+                    url = `https://wa.me/${918882342117}?text=${message}`;
                     break;
                 default:
                     alert(`${platform} link not configured yet.`);
